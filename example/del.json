@@ -4439,19 +4439,14 @@
       "elements": [
         "Procedure.reasonCode",
         "ServiceRequest.reasonCode",
-        "ServiceRequest.reasonReference",
-        "Task.status",
-        "Task.statusReason",
-        "Task.reasonCode"
+        "ServiceRequest.reasonReference"
       ],
       "current": {
         "qi_core_profiles": [
           "http://fhir.org/guides/onc/us-quality-core/StructureDefinition/us-quality-core-procedure",
           "http://fhir.org/guides/onc/us-quality-core/StructureDefinition/us-quality-core-servicerequest",
           "http://fhir.org/guides/onc/us-quality-core/StructureDefinition/us-quality-core-procedurenotdone",
-          "http://fhir.org/guides/onc/us-quality-core/StructureDefinition/us-quality-core-servicenotrequested",
-          "http://fhir.org/guides/onc/us-quality-core/StructureDefinition/us-quality-core-task",
-          "http://fhir.org/guides/onc/us-quality-core/StructureDefinition/us-quality-core-taskrejected"
+          "http://fhir.org/guides/onc/us-quality-core/StructureDefinition/us-quality-core-servicenotrequested"
         ],
         "us_core_profiles": [
 
@@ -4534,18 +4529,12 @@
     "mappings": {
       "elements": [
         "Procedure.code",
-        "Procedure.partOf",
-        "Task.code",
-        "Task.focus",
-        "Task.basedOn",
-        "Task.executionPeriod"
+        "Procedure.partOf"
       ],
       "current": {
         "qi_core_profiles": [
           "http://fhir.org/guides/onc/us-quality-core/StructureDefinition/us-quality-core-procedure",
-          "http://fhir.org/guides/onc/us-quality-core/StructureDefinition/us-quality-core-procedurenotdone",
-          "http://fhir.org/guides/onc/us-quality-core/StructureDefinition/us-quality-core-task",
-          "http://fhir.org/guides/onc/us-quality-core/StructureDefinition/us-quality-core-taskrejected"
+          "http://fhir.org/guides/onc/us-quality-core/StructureDefinition/us-quality-core-procedurenotdone"
         ],
         "us_core_profiles": [
 
