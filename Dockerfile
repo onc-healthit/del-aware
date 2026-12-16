@@ -1,4 +1,4 @@
-FROM cimg/ruby:3.3.6-node
+FROM cimg/ruby:3.3.14-node
 
 USER root
 

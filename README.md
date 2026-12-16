@@ -8,7 +8,7 @@ DEL-AWARE ingests an IG, a USCDI+ Data Element List with IG profile and element 
 
 ### Ruby Installation
 
-1. Ensure you have the correct version of Ruby installed (i.e. respects the version listed in the `.ruby-version` file). On Mac or Linux, one option is to use [rbenv](https://github.com/rbenv/rbenv) to manage Ruby versions. On Windows, one option is to use [RubyInstaller](https://rubyinstaller.org/). An installer for Ruby 3.3.6 is available [here](https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-3.3.6-2/rubyinstaller-devkit-3.3.6-2-x64.exe).
+1. Ensure you have the correct version of Ruby installed (i.e. respects the version listed in the `.ruby-version` file). On Mac or Linux, one option is to use [rbenv](https://github.com/rbenv/rbenv) to manage Ruby versions. On Windows, one option is to use [RubyInstaller](https://rubyinstaller.org/). An installer for Ruby 3.3.14 is available [here](https://github.com/oneclick/rubyinstaller2/releases/tag/RubyInstaller-3.3.14-1).
 
 2. Clone the repository locally.
 
