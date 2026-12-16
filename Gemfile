@@ -7,7 +7,7 @@ git_source(:github) { |repo_name| "https://github.com/#{repo_name}" }
 gemspec
 
 group :development, :test do
-  gem 'activesupport', '~> 7.0'
+  gem 'activesupport', '~> 8.0.5', '>= 8.0.5.2'
   gem 'bundler'
   gem 'bundler-audit'
   gem 'byebug'
